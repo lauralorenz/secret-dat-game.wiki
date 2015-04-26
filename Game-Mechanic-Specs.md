@@ -17,5 +17,5 @@ Screens:
 - Map (have to unlock each class in sequential order)
 - Store
 - Actual Level (include Inventory on screen or think about Inventory screen, Scoreboard [HP, Points])
-Pause Screen
+- Pause Screen
 
